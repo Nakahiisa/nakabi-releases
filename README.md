@@ -104,18 +104,6 @@ Weapons, armor and ammo come from a **manual in-game survey**. The other data re
 Official in-game notes remain the reference: when in doubt, trust what the game displays.
 
 ---
-
-<details>
-<summary><b>For developers</b></summary>
-
-<br>
-
-- **App**: [Tauri 2](https://tauri.app) (Rust) with a static HTML, CSS and JavaScript interface, no framework (`dist/`).
-- **Data**: it is generated from the Excel workbook in the `Données/` folder. After editing it, run `maj-donnees.bat` (or `node build-data.mjs`, Node 18+ is enough). Nothing is written if the workbook contains an error.
-- **Releasing**: `publier.bat` prepares the version, then the signed files are published to the Releases. The version number must always be higher than the previous one, otherwise already-installed apps won't offer the update.
-
-</details>
-
 ---
 
 <p align="center">
