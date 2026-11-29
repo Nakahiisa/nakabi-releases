@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img src="docs/banner.png" alt="NakABI Tactical HUB" width="100%">
 </p>
 
@@ -15,9 +15,8 @@
 </p>
 
 <p align="center">
-  <b>The operator terminal for <i>Arena Breakout: Infinite</i></b><br>
-  Compare weapons, ammo and armor, simulate a matchup, roll a random loadout,
-  and track your missions, keys and earnings, all without an internet connection.
+  <b>Your operator toolkit for <i>Arena Breakout: Infinite</i></b><br>
+  Compare weapons, ammo and armor, test matchups, generate random loadouts, and keep track of missions, keys and raid earnings — all in one place, even when you're offline.
 </p>
 
 <p align="center">
@@ -29,12 +28,12 @@
 ## Download
 
 1. Open the [**Releases**](https://github.com/Nakahiisa/nakabi-releases/releases/latest) page.
-2. Under **Assets**, download the Windows installer of the latest version.
-3. Run it: the app installs and opens.
+2. Under **Assets**, download the latest Windows installer.
+3. Run it to install and launch the app.
 
 > If Windows SmartScreen shows a warning on first launch, click **More info**, then **Run anyway**.
 
-Later versions are offered **automatically** inside the app, so you don't need to come back here.
+The app checks for updates automatically, so you won't need to download each new version manually.
 
 ---
 
@@ -43,19 +42,19 @@ Later versions are offered **automatically** inside the app, so you don't need t
 <table>
   <tr>
     <td width="50%"><img src="docs/screenshots/en/weapons.png" alt="Weapon comparison"><br><sub><b>Weapons</b> · compare up to 4 weapons with a radar chart</sub></td>
-    <td width="50%"><img src="docs/screenshots/en/matchup.png" alt="Weapon and ammo versus armor"><br><sub><b>Matchup</b> · does this ammo penetrate that armor?</sub></td>
+    <td width="50%"><img src="docs/screenshots/en/matchup.png" alt="Weapon and ammo versus armor"><br><sub><b>Matchup</b> · see how different ammo types perform against armor</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en/ammo.png" alt="Ammo comparison"><br><sub><b>Ammo</b> · penetration, damage, velocity</sub></td>
-    <td width="50%"><img src="docs/screenshots/en/armor.png" alt="Armor comparison"><br><sub><b>Armor</b> · helmets, body armor, armored rigs</sub></td>
+    <td width="50%"><img src="docs/screenshots/en/ammo.png" alt="Ammo comparison"><br><sub><b>Ammo</b> · penetration, damage and velocity</sub></td>
+    <td width="50%"><img src="docs/screenshots/en/armor.png" alt="Armor comparison"><br><sub><b>Armor</b> · helmets, body armor and armored rigs</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en/gear.png" alt="Gear and backpacks"><br><sub><b>Gear</b> · backpacks, chest rigs and slot layout</sub></td>
+    <td width="50%"><img src="docs/screenshots/en/gear.png" alt="Gear and backpacks"><br><sub><b>Gear</b> · backpacks, chest rigs and slot layouts</sub></td>
     <td width="50%"><img src="docs/screenshots/en/randomizer.png" alt="Randomizer"><br><sub><b>Randomizer</b> · random weapons, target loot and maps</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en/missions.png" alt="Season 7 missions"><br><sub><b>Missions</b> · season 7 progress tracking</sub></td>
-    <td width="50%"><img src="docs/screenshots/en/keys.png" alt="Key tracking"><br><sub><b>Keys</b> · openings and red items</sub></td>
+    <td width="50%"><img src="docs/screenshots/en/missions.png" alt="Season 7 missions"><br><sub><b>Missions</b> · track your Season 7 progress</sub></td>
+    <td width="50%"><img src="docs/screenshots/en/keys.png" alt="Key tracking"><br><sub><b>Keys</b> · track openings and red items</sub></td>
   </tr>
 </table>
 
@@ -65,23 +64,23 @@ Later versions are offered **automatically** inside the app, so you don't need t
 
 | Module | What it does |
 | --- | --- |
-| **Weapons** | 81 weapons with search, type filter, sorting and favorites. Compare 2 to 4 weapons side by side: numbers table, best values highlighted in green, and a radar chart. |
-| **Ammo** | 74 ammo types with penetration level, damage, armor damage and velocity. Same comparison view as weapons. |
-| **Armor** | 87 pieces of protection (helmets, body armor, armored rigs): tier, durability, weight, penalties and covered zones. |
-| **Gear** | Backpacks, chest rigs and armored rigs, with their slot layout. |
-| **Matchup** | Pick a weapon and an armor: every compatible ammo type is ranked from "penetrates, damage retained" to "reduced chance to penetrate". |
-| **Randomizer** | Random weapon rolls by category (with history), plus target loot and map rolls. |
-| **Missions** | Season 7 missions by chapter, with search and progress tracking. |
-| **Raids** | Raid journal: map, difficulty, Koens earned and history. |
-| **Keys** | Track remaining uses, openings and red items found, by difficulty and by map. |
-| **My money** | Record your Koens balance and follow how it evolves. |
-| **Account & backup** | Multiple operator profiles, automatic backups, JSON export and import. |
+| **Weapons** | 81 weapons with search, type filters, sorting and favorites. Compare 2 to 4 weapons side by side with a stats table, highlighted best values and a radar chart. |
+| **Ammo** | 74 ammo types with penetration level, damage, armor damage and velocity. Includes the same comparison view as weapons. |
+| **Armor** | 87 pieces of protection (helmets, body armor and armored rigs), with tier, durability, weight, penalties and covered zones. |
+| **Gear** | Backpacks, chest rigs and armored rigs, including their slot layouts. |
+| **Matchup** | Select a weapon and a piece of armor to see how each compatible ammo type performs, from reliable penetration to reduced chances of penetration. |
+| **Randomizer** | Roll random weapons by category, browse your roll history, or randomize target loot and maps. |
+| **Missions** | Season 7 missions organized by chapter, with search and progress tracking. |
+| **Raids** | Keep a raid journal with map, difficulty, Koens earned and raid history. |
+| **Keys** | Track remaining uses, opened rooms and red items found, organized by difficulty and map. |
+| **Koens tracker** | Record your Koens balance and follow how it changes over time. |
+| **Account & backup** | Manage multiple operator profiles, automatic backups, and JSON export and import. |
 
 ---
 
 ## Customization
 
-Four color themes, switchable in one click from the header, and a full interface in **English** or **French**.
+Choose from four color themes directly from the header. The full interface is available in **English** and **French**.
 
 <p align="center">
   <img src="docs/screenshots/en/themes.png" alt="The four themes: violet, red, glacier, black and gold" width="720">
@@ -89,17 +88,17 @@ Four color themes, switchable in one click from the header, and a full interface
 
 ---
 
-## Your data stays with you
+## Your data stays on your device
 
-- The app works **offline**: no account to create, and your data is never uploaded. It only contacts GitHub to check for new versions.
-- Your favorites, missions, keys, rolls and money are stored **on your device**.
-- You can export everything as JSON at any time (**Account & backup** module), and the app also keeps automatic backups on its own.
+- The app works **offline**: no account is needed, and your data is never uploaded. The only network connection is used to check GitHub for new versions.
+- Your favorites, missions, keys, randomizer history and Koens are stored **locally on your device**.
+- You can export your data as JSON at any time from the **Account & backup** module. The app also keeps automatic backups.
 
 ## Data sources
 
-Weapons, armor and ammo come from a **manual in-game survey**. The other data relies on public sources, credited in the app footer: ABI Builder (armored rigs, chest rigs, missions), ABI Database (backpacks), QRTS and ABI Wiki (keys).
+Weapon, armor and ammo stats were **collected manually in-game**. Other data comes from public community resources, credited in the app footer: ABI Builder (armored rigs, chest rigs and missions), ABI Database (backpacks), QRTS and ABI Wiki (keys).
 
-Official in-game notes remain the reference: when in doubt, trust what the game displays.
+Game data can change with updates, so when something doesn't match, the information displayed in-game should take priority.
 
 ---
 
