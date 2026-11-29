@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="NakABI Tactical HUB" width="100%">
+  <img src="banner-en.png" alt="NakABI Tactical HUB" width="100%">
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/en/home.png" alt="NakABI Tactical HUB home screen" width="900">
+  <img src="en-home.png" alt="NakABI Tactical HUB home screen" width="900">
 </p>
 
 ---
@@ -42,20 +42,20 @@ Later versions are offered **automatically** inside the app, so you don't need t
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en/weapons.png" alt="Weapon comparison"><br><sub><b>Weapons</b> · compare up to 4 weapons with a radar chart</sub></td>
-    <td width="50%"><img src="docs/screenshots/en/matchup.png" alt="Weapon and ammo versus armor"><br><sub><b>Matchup</b> · does this ammo penetrate that armor?</sub></td>
+    <td width="50%"><img src="en-weapons.png" alt="Weapon comparison"><br><sub><b>Weapons</b> · compare up to 4 weapons with a radar chart</sub></td>
+    <td width="50%"><img src="en-matchup.png" alt="Weapon and ammo versus armor"><br><sub><b>Matchup</b> · does this ammo penetrate that armor?</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en/ammo.png" alt="Ammo comparison"><br><sub><b>Ammo</b> · penetration, damage, velocity</sub></td>
-    <td width="50%"><img src="docs/screenshots/en/armor.png" alt="Armor comparison"><br><sub><b>Armor</b> · helmets, body armor, armored rigs</sub></td>
+    <td width="50%"><img src="en-ammo.png" alt="Ammo comparison"><br><sub><b>Ammo</b> · penetration, damage, velocity</sub></td>
+    <td width="50%"><img src="en-armor.png" alt="Armor comparison"><br><sub><b>Armor</b> · helmets, body armor, armored rigs</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en/gear.png" alt="Gear and backpacks"><br><sub><b>Gear</b> · backpacks, chest rigs and slot layout</sub></td>
-    <td width="50%"><img src="docs/screenshots/en/randomizer.png" alt="Randomizer"><br><sub><b>Randomizer</b> · random weapons, target loot and maps</sub></td>
+    <td width="50%"><img src="en-gear.png" alt="Gear and backpacks"><br><sub><b>Gear</b> · backpacks, chest rigs and slot layout</sub></td>
+    <td width="50%"><img src="en-randomizer.png" alt="Randomizer"><br><sub><b>Randomizer</b> · random weapons, target loot and maps</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/en/missions.png" alt="Season 7 missions"><br><sub><b>Missions</b> · season 7 progress tracking</sub></td>
-    <td width="50%"><img src="docs/screenshots/en/keys.png" alt="Key tracking"><br><sub><b>Keys</b> · openings and red items</sub></td>
+    <td width="50%"><img src="en-missions.png" alt="Season 7 missions"><br><sub><b>Missions</b> · season 7 progress tracking</sub></td>
+    <td width="50%"><img src="en-keys.png" alt="Key tracking"><br><sub><b>Keys</b> · openings and red items</sub></td>
   </tr>
 </table>
 
@@ -86,7 +86,7 @@ Later versions are offered **automatically** inside the app, so you don't need t
 Four color themes, switchable in one click from the header, and a full interface in **English** or **French**.
 
 <p align="center">
-  <img src="docs/screenshots/en/themes.png" alt="The four themes: violet, red, glacier, black and gold" width="720">
+  <img src="en-themes.png" alt="The four themes: violet, red, glacier, black and gold" width="720">
 </p>
 
 ---
@@ -103,7 +103,6 @@ Weapons, armor and ammo come from a **manual in-game survey**. The other data re
 
 Official in-game notes remain the reference: when in doubt, trust what the game displays.
 
----
 ---
 
 <p align="center">

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.fr.png" alt="NakABI Tactical HUB" width="100%">
+  <img src="banner-fr.png" alt="NakABI Tactical HUB" width="100%">
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/fr/accueil.png" alt="Accueil de NakABI Tactical HUB" width="900">
+  <img src="fr-home.png" alt="Accueil de NakABI Tactical HUB" width="900">
 </p>
 
 ---
@@ -42,20 +42,20 @@ Les versions suivantes sont proposées **automatiquement** dans l'application : 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/fr/armes.png" alt="Comparaison d'armes"><br><sub><b>Armes</b> · comparaison jusqu'à 4 armes avec radar</sub></td>
-    <td width="50%"><img src="docs/screenshots/fr/duel.png" alt="Duel arme et munition contre armure"><br><sub><b>Duel</b> · une munition perce-t-elle cette armure ?</sub></td>
+    <td width="50%"><img src="fr-weapons.png" alt="Comparaison d'armes"><br><sub><b>Armes</b> · comparaison jusqu'à 4 armes avec radar</sub></td>
+    <td width="50%"><img src="fr-matchup.png" alt="Duel arme et munition contre armure"><br><sub><b>Duel</b> · une munition perce-t-elle cette armure ?</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/fr/munitions.png" alt="Comparaison de munitions"><br><sub><b>Munitions</b> · pénétration, dégâts, vitesse</sub></td>
-    <td width="50%"><img src="docs/screenshots/fr/armures.png" alt="Comparaison d'armures"><br><sub><b>Armures</b> · casques, armures corporelles, rigs blindés</sub></td>
+    <td width="50%"><img src="fr-ammo.png" alt="Comparaison de munitions"><br><sub><b>Munitions</b> · pénétration, dégâts, vitesse</sub></td>
+    <td width="50%"><img src="fr-armor.png" alt="Comparaison d'armures"><br><sub><b>Armures</b> · casques, armures corporelles, rigs blindés</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/fr/equipements.png" alt="Équipements et sacs à dos"><br><sub><b>Équipements</b> · sacs à dos, gilets et grille d'emplacements</sub></td>
-    <td width="50%"><img src="docs/screenshots/fr/randomizer.png" alt="Randomizer"><br><sub><b>Randomizer</b> · tirages d'armes, de Target Loot et de cartes</sub></td>
+    <td width="50%"><img src="fr-gear.png" alt="Équipements et sacs à dos"><br><sub><b>Équipements</b> · sacs à dos, gilets et grille d'emplacements</sub></td>
+    <td width="50%"><img src="fr-randomizer.png" alt="Randomizer"><br><sub><b>Randomizer</b> · tirages d'armes, de Target Loot et de cartes</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/fr/missions.png" alt="Missions de saison 7"><br><sub><b>Missions</b> · suivi de la saison 7</sub></td>
-    <td width="50%"><img src="docs/screenshots/fr/cles.png" alt="Suivi des clés"><br><sub><b>Clés</b> · ouvertures et objets rouges</sub></td>
+    <td width="50%"><img src="fr-missions.png" alt="Missions de saison 7"><br><sub><b>Missions</b> · suivi de la saison 7</sub></td>
+    <td width="50%"><img src="fr-keys.png" alt="Suivi des clés"><br><sub><b>Clés</b> · ouvertures et objets rouges</sub></td>
   </tr>
 </table>
 
@@ -86,11 +86,11 @@ Les versions suivantes sont proposées **automatiquement** dans l'application : 
 Quatre thèmes de couleur, changeables en un clic depuis l'en-tête, et une interface en **français** ou en **anglais**.
 
 <p align="center">
-  <img src="docs/screenshots/fr/themes.png" alt="Les quatre thèmes : violet, rouge, glacier, noir et or" width="720">
+  <img src="fr-themes.png" alt="Les quatre thèmes : violet, rouge, glacier, noir et or" width="720">
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/fr/english.png" alt="Interface en anglais" width="720"><br>
+  <img src="fr-english.png" alt="Interface en anglais" width="720"><br>
   <sub>L'interface complète est disponible en anglais.</sub>
 </p>
 
@@ -107,19 +107,6 @@ Quatre thèmes de couleur, changeables en un clic depuis l'en-tête, et une inte
 Les armes, armures et munitions viennent d'un **relevé manuel** fait en jeu. Les autres données s'appuient sur des sources publiques, créditées dans le pied de page de l'application : ABI Builder (rigs blindés, gilets, missions), ABI Database (sacs à dos), QRTS et ABI Wiki (clés).
 
 Les notes officielles en jeu restent la référence : en cas de doute, fie-toi à ce que le jeu affiche.
-
----
-
-<details>
-<summary><b>Pour les développeurs</b></summary>
-
-<br>
-
-- **Application** : [Tauri 2](https://tauri.app) (Rust) avec une interface statique en HTML, CSS et JavaScript, sans framework (`dist/`).
-- **Données** : elles sont générées depuis le classeur Excel du dossier `Données/`. Après l'avoir modifié, lance `maj-donnees.bat` (ou `node build-data.mjs`, Node 18+ suffit). Rien n'est écrit si le classeur contient une erreur.
-- **Publication** : `publier.bat` prépare la version, puis les fichiers signés sont publiés dans les Releases. Le numéro de version doit toujours être supérieur au précédent, sinon les applications déjà installées ne proposent pas la mise à jour.
-
-</details>
 
 ---
 
